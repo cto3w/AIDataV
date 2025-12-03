@@ -4,7 +4,7 @@ import { COMPONENT_CONFIG } from '../constants.tsx';
 const getAiClient = () => {
   const modelName = import.meta.env.AIMEM_MODEL_NAME || 'qwen3-coder:480b-cloud';
   const apiUrl = import.meta.env.AIMEM_API_URL || '/api/ollama';
-  const apiKey = import.meta.env.AIMEM_API_KEY || 'fbf15780b447495b9dfe85d76cfe6835.CklJ55EeWnknXOyiS6bTRshZ';
+  const apiKey = import.meta.env.AIMEM_API_KEY || '[your ollama cloud key]';
 
   console.log('AI Client Configuration:', { modelName, apiUrl, apiKey: apiKey ? '[SET]' : '[NOT SET]' });
 
